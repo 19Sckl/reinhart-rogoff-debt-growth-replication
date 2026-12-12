@@ -1,0 +1,59 @@
+{
+  "input": "data/rr_keycolumns.csv",
+  "rows": 1275,
+  "countries": 20,
+  "years": [
+    1946,
+    2009
+  ],
+  "missing_debt_ratio": 74,
+  "missing_growth": 37,
+  "complete_debt_growth_rows": 1175,
+  "bucket_summary": [
+    {
+      "bucket": "0-30%",
+      "debt_classified_rows": 450,
+      "complete_country_years": 426,
+      "countries": 17,
+      "mean_growth_pct": 4.1735,
+      "median_growth_pct": 4.1454,
+      "sd_growth_pct": 2.8587,
+      "countries_in_equal_country_mean": 17,
+      "equal_country_mean_growth_pct": 3.9769
+    },
+    {
+      "bucket": "30-60%",
+      "debt_classified_rows": 440,
+      "complete_country_years": 439,
+      "countries": 20,
+      "mean_growth_pct": 3.0921,
+      "median_growth_pct": 3.1046,
+      "sd_growth_pct": 2.8981,
+      "countries_in_equal_country_mean": 20,
+      "equal_country_mean_growth_pct": 3.0218
+    },
+    {
+      "bucket": "60-90%",
+      "debt_classified_rows": 200,
+      "complete_country_years": 200,
+      "countries": 19,
+      "mean_growth_pct": 3.1866,
+      "median_growth_pct": 2.8978,
+      "sd_growth_pct": 2.7927,
+      "countries_in_equal_country_mean": 19,
+      "equal_country_mean_growth_pct": 3.0424
+    },
+    {
+      "bucket": ">90%",
+      "debt_classified_rows": 111,
+      "complete_country_years": 110,
+      "countries": 10,
+      "mean_growth_pct": 2.168,
+      "median_growth_pct": 2.3353,
+      "sd_growth_pct": 3.5059,
+      "countries_in_equal_country_mean": 10,
+      "equal_country_mean_growth_pct": 1.9338
+    }
+  ],
+  "note": "The pooled mean weights every available country-year equally. The equal-country mean first averages within country and bucket, then gives each country one equal vote. Neither is a causal effect."
+}

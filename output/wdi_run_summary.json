@@ -1,0 +1,63 @@
+{
+  "source": "World Bank, World Development Indicators (WDI)",
+  "retrieved_on": "2026-12-11",
+  "api_lastupdated": [
+    "2026-11-11"
+  ],
+  "start_year": 1970,
+  "end_year": 2024,
+  "indicators": {
+    "GC.DOD.TOTL.GD.ZS": "debt_gdp_pct",
+    "NY.GDP.MKTP.KD.ZG": "gdp_growth_pct"
+  },
+  "debt_indicator_url": "https://api.worldbank.org/v2/country/all/indicator/GC.DOD.TOTL.GD.ZS",
+  "growth_indicator_url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG",
+  "country_aggregate_rule": "Keep economies with World Bank region_id other than NA.",
+  "caution": "WDI central-government debt is not identical to the historical RR series; coverage and definitions vary by country and year.",
+  "snapshot_file": "data/wdi_snapshot_1970_2024.csv",
+  "rows_in_snapshot": 11935,
+  "economies_in_snapshot": 217,
+  "complete_debt_growth_country_years": 1649,
+  "countries_with_complete_observations": 109,
+  "missing_debt": 10286,
+  "missing_growth": 1739,
+  "bucket_results": [
+    {
+      "bucket": "0-30%",
+      "country_years": 416,
+      "countries": 60,
+      "mean_growth_pct": 3.8583,
+      "median_growth_pct": 3.9741,
+      "sd_growth_pct": 4.1825,
+      "equal_country_mean_growth_pct": 4.2373
+    },
+    {
+      "bucket": "30-60%",
+      "country_years": 688,
+      "countries": 73,
+      "mean_growth_pct": 3.4066,
+      "median_growth_pct": 3.6089,
+      "sd_growth_pct": 3.8185,
+      "equal_country_mean_growth_pct": 3.2036
+    },
+    {
+      "bucket": "60-90%",
+      "country_years": 326,
+      "countries": 59,
+      "mean_growth_pct": 3.0556,
+      "median_growth_pct": 3.3019,
+      "sd_growth_pct": 4.3545,
+      "equal_country_mean_growth_pct": 2.9522
+    },
+    {
+      "bucket": ">90%",
+      "country_years": 219,
+      "countries": 32,
+      "mean_growth_pct": 2.0455,
+      "median_growth_pct": 2.5238,
+      "sd_growth_pct": 4.4027,
+      "equal_country_mean_growth_pct": 1.4579
+    }
+  ],
+  "model_note": "Two-way fixed-effects specifications with country-clustered standard errors are descriptive associations, not causal estimates."
+}

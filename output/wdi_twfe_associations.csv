@@ -1,0 +1,4 @@
+specification,term,coefficient,clustered_se_country,p_value,ci95_low,ci95_high,country_years,countries,country_fixed_effects,year_fixed_effects,interpretation_warning
+current debt; country and year FE,debt_10pp,-0.21414881126275526,0.052351594670166694,4.302806835678498e-05,-0.316756051349521,-0.11154157117598948,1649,109,True,True,Association only; not a causal estimate.
+one-year lag + >90% indicator; country and year FE,lag_debt_10pp,-0.06835077427302,0.08885192185804024,0.4417353383006548,-0.24249734107194607,0.10579579252590607,1491,102,True,True,Association only; not a causal estimate.
+one-year lag + >90% indicator; country and year FE,lag_above90,0.38971533242304424,0.5905515372432828,0.5093067316422091,-0.7677444115885546,1.547175076434643,1491,102,True,True,Association only; not a causal estimate.

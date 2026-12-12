@@ -1,0 +1,12 @@
+# Normalize text files across operating systems.
+* text=auto eol=lf
+
+# Keep binary research artifacts intact.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary
+*.xls binary
+*.dta binary
+*.zip binary
